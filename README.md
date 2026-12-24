@@ -4,80 +4,82 @@
 
 # badgerIsland — Android Dynamic Island
 
-**Android cihazlar için iPhone tarzı, kaydırılabilir ve çok fonksiyonlu Dinamik Ada deneyimi.**
+**An iPhone-style, swipeable, multi-functional Dynamic Island experience for Android devices.**
 
-[![Release](https://img.shields.io/github/v/release/mehmetgokdeniz/badgerIsland?style=for-the-badge&color=0A84FF&label=Son%20S%C3%BCr%C3%BCm)](https://github.com/mehmetgokdeniz/badgerIsland/releases/latest)
+**[English](./README.md)** · **[Türkçe](./README.tr.md)**
+
+[![Release](https://img.shields.io/github/v/release/mehmetgokdeniz/badgerIsland?style=for-the-badge&color=0A84FF&label=Latest%20Release)](https://github.com/mehmetgokdeniz/badgerIsland/releases/latest)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-34C759?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mehmetgokdeniz/badgerIsland/releases/latest)
-[![Download APK](https://img.shields.io/badge/%C4%B0ndir-APK%20v1.7.4-BF5AF2?style=for-the-badge&logo=download&logoColor=white)](https://github.com/mehmetgokdeniz/badgerIsland/releases/latest/download/badgerIsland-v1.7.4.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK%20v1.7.4-BF5AF2?style=for-the-badge&logo=download&logoColor=white)](https://github.com/mehmetgokdeniz/badgerIsland/releases/latest/download/badgerIsland-v1.7.4.apk)
 
 </div>
 
 ---
 
-## ✨ Dinamik Ada Önizlemesi
+## ✨ Dynamic Island Preview
 
 <div align="center">
-  <img src="assets/island-showcase.png" alt="badgerIsland Dynamic Island Önizleme" width="100%" />
+  <img src="assets/island-showcase.png" alt="badgerIsland Dynamic Island Preview" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="assets/island-events.png" alt="Ödeme, Alarm ve Sistem Kartları" width="100%" />
+  <img src="assets/island-events.png" alt="Payment, Alarm, and System Cards" width="100%" />
 </div>
 
 ---
 
-## 🚀 Öne Çıkan Özellikler
+## 🚀 Key Features
 
-### 🧭 Ana Ekranda Sağa / Sola Kaydırılabilir Çok Fonksiyonlu Ada
-Ada artık ana ekranda sabit kalmaz! Kapsülü **sağa veya sola kaydırarak** (hem kapalı hem açık halde) 6 canlı panel arasında akıcı animasyonla gezebilirsin:
+### 🧭 Swipeable Multi-Functional Island on the Home Screen
+The island is no longer static on the home screen. **Swipe left or right** on the capsule (collapsed or expanded) to smoothly move across 6 live panels:
 
-| Panel | Ne İşe Yarar? |
+| Panel | Purpose |
 | :--- | :--- |
-| 🕐 **Saat & Özet** | Anlık saat, tarih, pil durumu, yaklaşan alarm ve hızlı kısayollar |
-| 🎵 **Müzik** | Çalan / son çalan şarkı bilgisi, oynat-duraklat, ileri-geri, ses çıkışı ve tek tıkla oynatıcı açma |
-| 📞 **Son Aramalar** | Gelen, giden ve cevapsız son aramalar listesi + tek dokunuşla geri arama |
-| 💬 **SMS & Mesajlar** | Son gelen SMS'ler ve bildirim mesajları önizlemesi + tek dokunuşla mesajı açma |
-| 🌤️ **Hava Durumu** | Seçili şehir için anlık sıcaklık, hava durumu ikonu ve tek dokunuşla yenileme |
-| ⚡ **Hızlı Araçlar** | Fener, ses modu (Zil / Titreşim / Sessiz), Rahatsız Etme, zamanlayıcı, ekran görüntüsü ve kamera |
+| 🕐 **Clock & Summary** | Live clock, date, battery status, upcoming alarm, and quick shortcuts |
+| 🎵 **Music** | Currently/last playing track info, play/pause, next/previous, audio output, and one-tap player launch |
+| 📞 **Recent Calls** | Incoming, outgoing, and missed calls list with one-tap callback |
+| 💬 **SMS & Messages** | Preview of recent SMS and message notifications with one-tap open |
+| 🌤️ **Weather** | Current temperature and weather icon for the selected city with one-tap refresh |
+| ⚡ **Quick Tools** | Flashlight, sound mode (Ring / Vibrate / Silent), Do Not Disturb, timer, screenshot, and camera |
 
-### 🎧 Gelişmiş Müzik & Medya Deneyimi
-- **Tam Cihaz İzolasyonu:** Sadece kendi telefonunda yerel olarak çalan müzikleri gösterir; aynı Wi-Fi'daki Cast cihazları veya farklı telefonlardaki Spotify Connect / çoklu cihaz oturumlarıyla **karışmaz**.
-- **Samsung Music & OEM Uyumluluğu:** Samsung Music, Mi Music, VLC, Poweramp ve benzeri oynatıcılarda müzik açıldığında kesinti/durma olmadan akıcı çalışır.
-- **Canlı Şarkı Sözleri & Ekolayzır:** Senkronize LRC şarkı sözleri, albüm kapağına göre dinamik parlama ve animasyonlu ekolayzır.
+### 🎧 Enhanced Music & Media Experience
+- **Strict Device Isolation:** Shows only music playing locally on your own phone; never mixes with Cast devices on the same Wi-Fi or remote Spotify Connect / multi-device sessions on other phones.
+- **Samsung Music & OEM Compatibility:** Runs smoothly without interruption on Samsung Music, Mi Music, VLC, Poweramp, and similar players.
+- **Live Lyrics & Equalizer:** Synced LRC lyrics, dynamic album-art glow, and an animated equalizer.
 
-### 🔔 Bildirimler, Aramalar ve Canlı Etkinlikler
-- **Hızlı Yanıtlama:** Mesaj bildirimlerine uygulamayı açmadan doğrudan ada içinden cevap yazma.
-- **Arama Kontrolü:** Gelen ve devam eden aramalarda cevaplama, reddetme ve süre takibi.
-- **Çift Aktivite Balonu:** Aynı anda iki etkinlik (ör. müzik + zamanlayıcı) yan yana kapsül ve balon olarak görünür.
-- **Kilit Ekranı Gizliliği:** Telefon kilitliyken kişisel arama geçmişi, SMS içeriği ve özel bildirimler otomatik gizlenir.
-- **Liquid Glass & Tam Özelleştirme:** Konum, boyut, çentik/kamera hizalama, şeffaflık, çerçeve, renk ve animasyon esnekliği ayarları.
+### 🔔 Notifications, Calls & Live Activities
+- **Quick Reply:** Reply to message notifications directly from inside the island without opening the app.
+- **Call Controls:** Answer, decline, and track duration for incoming and active calls.
+- **Dual Activity Bubble:** Displays two simultaneous activities (e.g., music + timer) side by side as a capsule and bubble.
+- **Lock Screen Privacy:** Personal call history, SMS contents, and sensitive notifications are automatically hidden while the phone is locked.
+- **Liquid Glass & Full Customization:** Adjust position, size, notch/camera alignment, transparency, border, color, and animation springiness.
 
 ---
 
-## 📱 Uygulama Arayüzü
+## 📱 App Interface
 
 <div align="center">
-  <img src="assets/app-screens.png" alt="badgerIsland Uygulama Ekranları" width="100%" />
+  <img src="assets/app-screens.png" alt="badgerIsland App Screens" width="100%" />
 </div>
 
 ---
 
-## 📥 İndirme ve Kurulum
+## 📥 Download & Installation
 
-1. [**Releases (Sürümler)**](https://github.com/mehmetgokdeniz/badgerIsland/releases/latest) sayfasından son sürüm **`badgerIsland-v1.7.4.apk`** dosyasını indir.
-2. Daha önce farklı imzalı eski bir sürüm kuruluysa önce eski sürümü kaldır, ardından yeni APK'yı yükle.
-3. Uygulamayı aç ve gerekli temel izinleri ver:
-   - **Erişilebilirlik (Accessibility):** Adanın durum çubuğu üzerinde çizilebilmesi için gereklidir.
-   - **Bildirim Erişimi:** Müzik, mesajlar, indirme ilerlemesi ve zamanlayıcılar için gereklidir.
-   - *(Opsiyonel)* **Arama Kaydı / SMS:** Ana ekranda sağa-sola kaydırınca Son Aramalar ve SMS panellerini kullanmak için kart içindeki **İzin Ver** butonuna dokunabilirsin.
-4. **Görünüm → Konum ve Boyut** menüsünden kapsülü telefonunun ön kamerasına tam hizala.
+1. Download the latest **`badgerIsland-v1.7.4.apk`** from the [**Releases**](https://github.com/mehmetgokdeniz/badgerIsland/releases/latest) page.
+2. If an older version signed with a different key is installed, uninstall it first before installing the new APK.
+3. Open the app and grant the required permissions:
+   - **Accessibility:** Required to draw the island over the status bar.
+   - **Notification Access:** Required for music, messages, download progress, and timers.
+   - *(Optional)* **Call Log / SMS:** Tap **Grant Permission** inside the card to enable the Recent Calls and SMS panels when swiping on the home screen.
+4. Go to **Appearance → Position & Size** to align the capsule precisely with your front camera.
 
-> 💡 **Android 13+ Notu:** Erişilebilirlik anahtarı gri görünürse *Uygulama Bilgileri → Sağ üst `⋮` menü → Kısıtlanmış ayarlara izin ver* adımını uyguladıktan sonra tekrar etkinleştirebilirsin.
+> 💡 **Android 13+ Note:** If the Accessibility toggle appears grayed out, open *App Info → top-right `⋮` menu → Allow restricted settings*, then try enabling it again.
 
 ---
 
 <div align="center">
-  <sub>Bu depo yalnızca uygulama tanıtımı, önizleme görselleri ve derlenmiş resmi APK sürümlerini barındırır.</sub>
+  <sub>This repository hosts only the app showcase, preview images, and official compiled APK releases.</sub>
 </div>
